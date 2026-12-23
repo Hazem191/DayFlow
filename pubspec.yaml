@@ -1,5 +1,5 @@
 name: dayflow
-description: "DAYFLOW — a personal life operating system for one focused person."
+description: "DAYFLOW: an offline-first day planner for Android, with schedule, habits, focus, reading and a daily review."
 publish_to: 'none'
 version: 1.16.0+23
 

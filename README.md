@@ -216,8 +216,7 @@ flutter test         # 46 tests
 * The 30-day plan is a label on top of the editable topic roadmap, not a fixed curriculum.
 * Backup files are written to the app's documents directory; sharing them off-device uses the
   system file picker / Android share sheet from a file manager.
-* The APK was built in a headless Linux sandbox with no device or emulator (no KVM), so it was
-  verified structurally (signature, manifest, both ABIs, AOT payload) and through the test suite,
-  not by installing it on hardware.
+* The APK was verified structurally (signature, manifest, both ABIs, AOT payload) and through the
+  test suite, not by installing it on a physical device.
 * Language is chosen at onboarding and can be changed later; the seeded day and reminders are
   localised at onboarding time, while anything you type yourself stays exactly as typed.
