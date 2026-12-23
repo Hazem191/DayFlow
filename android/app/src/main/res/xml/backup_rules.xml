@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and older: back up the database, the shared preferences (the
+     widget snapshot and the auto-backup bookkeeping) and the profile photo. -->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="sharedpref" path="." />
+    <include domain="file" path="profile" />
+</full-backup-content>

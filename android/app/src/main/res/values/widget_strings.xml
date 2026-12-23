@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_app_name">DAYFLOW</string>
+    <string name="widget_next">WHAT\'S NEXT</string>
+    <string name="widget_all_done">All done for today</string>
+    <string name="widget_no_data">Open DAYFLOW to set up your day</string>
+    <string name="widget_description">Today\'s progress and what is next</string>
+    <string name="widget_description_wide">Today\'s progress and what is next, wide</string>
+    <string name="widget_label_wide">DAYFLOW wide</string>
+    <string name="focus_channel_name">Focus timer</string>
+    <string name="focus_channel_desc">Shows the running focus session</string>
+    <string name="focus_running_text">Focus session running</string>
+    <string name="focus_paused_text">Focus session paused</string>
+    <string name="focus_pause">Pause</string>
+    <string name="focus_resume">Resume</string>
+    <string name="focus_stop">Stop</string>
+</resources>

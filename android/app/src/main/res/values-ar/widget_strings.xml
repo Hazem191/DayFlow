@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_app_name">DAYFLOW</string>
+    <string name="widget_next">التالي؟</string>
+    <string name="widget_all_done">أنجزت كل شيء اليوم</string>
+    <string name="widget_no_data">افتح DAYFLOW لترتيب يومك</string>
+    <string name="widget_description">تقدم اليوم وما هو التالي</string>
+    <string name="widget_description_wide">تقدم اليوم وما هو التالي — عرض عريض</string>
+    <string name="widget_label_wide">DAYFLOW عريض</string>
+    <string name="focus_channel_name">مؤقت التركيز</string>
+    <string name="focus_channel_desc">يظهر جلسة التركيز الجارية</string>
+    <string name="focus_running_text">جلسة تركيز جارية</string>
+    <string name="focus_paused_text">جلسة التركيز متوقفة</string>
+    <string name="focus_pause">إيقاف مؤقت</string>
+    <string name="focus_resume">متابعة</string>
+    <string name="focus_stop">إنهاء</string>
+</resources>
